@@ -48,5 +48,4 @@ Thumbs.db
 .streamlit/
 
 # Dataset files (large files)
-dataset/*
 !dataset/.gitkeep
